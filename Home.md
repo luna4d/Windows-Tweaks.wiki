@@ -5,4 +5,8 @@ https://support.microsoft.com/ko-kr/help/3080351/how-to-manage-windows-10-notifi
 
 http://www.msfn.org/board/topic/41008-visual-effects-performance-in-registry/
 
+Completely VisualEffects Detail
+By AriesSyntax, October 7, 2004 in Unattended Windows 2000/XP/2003
+http://www.msfn.org/board/topic/29367-completely-visualeffects-detail/?tab=comments#comment-201743
+
 https://technet.microsoft.com/ko-kr/library/bb490996.aspx

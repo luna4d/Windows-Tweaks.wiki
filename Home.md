@@ -10,3 +10,6 @@ By AriesSyntax, October 7, 2004 in Unattended Windows 2000/XP/2003
 http://www.msfn.org/board/topic/29367-completely-visualeffects-detail/?tab=comments#comment-201743
 
 https://technet.microsoft.com/ko-kr/library/bb490996.aspx
+
+Processor Scheduling in Windows 10/8/7
+http://www.thewindowsclub.com/processor-scheduling-in-windows-7-8

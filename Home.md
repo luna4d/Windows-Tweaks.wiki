@@ -15,3 +15,5 @@ Processor Scheduling in Windows 10/8/7
 http://www.thewindowsclub.com/processor-scheduling-in-windows-7-8
 Win32PrioritySeparation
 https://technet.microsoft.com/library/Cc976120
+
+https://msdn.microsoft.com/ko-kr/library/Dn251565.aspx
